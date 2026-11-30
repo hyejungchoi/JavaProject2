@@ -12,9 +12,15 @@ package jungol.java.q8829;
 //    }
 //}
 
+//public class Main{
+//    public static void main(String[] args){
+//        System.out.print("I am a ");
+//        System.out.print("good student.");
+//    }
+//}
+
 public class Main{
     public static void main(String[] args){
-        System.out.print("I am a ");
-        System.out.print("good student.");
+        System.out.print("Programming! It's fun.");
     }
 }
