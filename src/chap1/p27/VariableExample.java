@@ -9,3 +9,4 @@ public class VariableExample {
         System.out.println(result);
     }
 }
+

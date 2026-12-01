@@ -1,4 +1,4 @@
-package chap1p22;
+package chap1.p22;
 
 public class CommentExample {
     public static void main(String[] args) {
