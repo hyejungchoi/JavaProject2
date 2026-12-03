@@ -14,7 +14,7 @@ public class ArrayExample {
             sum +=scores[i];
         }
         System.out.println("sum:" + sum);
-        double avg =(double) sum/4;
+        double avg =(double) sum/scores.length;
         System.out.println("avg:" + avg);
     }
 }
