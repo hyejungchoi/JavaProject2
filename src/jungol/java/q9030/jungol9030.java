@@ -1,4 +1,4 @@
-package jungol.java.q8829.q8829.q9030;
+package jungol.java.q9030;
 
 import java.util.Scanner;
 
