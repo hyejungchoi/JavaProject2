@@ -27,5 +27,10 @@ public class StringEqualsExample {
         if(strVar3.equals(strVar4)){
             System.out.println("두 문자열이 같음");
         }
+
+    System.out.println(System.identityHashCode(strVar1));
+    System.out.println(System.identityHashCode(strVar2));
+    System.out.println(System.identityHashCode(strVar3));
+    System.out.println(System.identityHashCode(strVar4));
     }
 }
