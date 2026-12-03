@@ -9,5 +9,11 @@ public class AdForExample {
             sum += s;
         }
         System.out.println("sum :" + sum);
+
+        int sum2=0;
+        for(int i =0; i< scores.length; i++){
+            sum2 +=scores[i];
+        }
+        System.out.println("sum2 :" + sum2);
     }
 }
