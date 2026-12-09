@@ -1,0 +1,30 @@
+package chap3.p54;
+
+public class Audio implements RemoteControl{
+    private int volume;
+
+    public void turnOn(){
+        System.out.println("Turn On audio");
+    }
+
+    public void turnOff() {
+        System.out.println("Turn OFF audio");
+    }
+
+    @Override
+    public void setMaxVolume(int volume) {
+
+    }
+
+    public void setVolume (int volume){
+        if(volume> RemoteControl.MAX_VOLUME){
+            this.volume = RemoteControl.MAX_VOLUME;
+        }else if (volume < RemoteControl.MIN_VOLUME){
+            this.volume = RemoteControl.MIN_VOLUME;
+        }else{
+            this.volume= volume;
+        }
+
+        System.out.println("현재 AUDIO 볼륨 : "+ this.volume);
+    }
+}
