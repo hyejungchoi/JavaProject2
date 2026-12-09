@@ -11,5 +11,27 @@ public class RemoteControlExample {
         rc= new Audio();
         rc.turnOn();
         rc.turnOff();
+
+
+        //p57 ----------------------------------------\
+        RemoteControl rc2= new RemoteControl() {
+
+            @Override
+            public void turnOn() {
+                System.out.println("RemoteControl - turnOn");
+            }
+
+            @Override
+            public void turnOff() {
+                System.out.println("RemoteControl - turnOff");
+            }
+
+            @Override
+            public void setMaxVolume(int volume) {
+            }
+        };
+
+        rc2.turnOn();
+        rc2.turnOff();
     }
 }
