@@ -3,15 +3,15 @@ package Quiz.student;
 import java.util.Scanner;
 
     class Student {
-        private String Num;
+        private int Num;
         private String Name;
 
-        public Student(String Num, String Name) {
+        public Student(int Num, String Name) {
             this.Num = Num;
             this.Name = Name;
         }
 
-        public String getNum() {
+        public int getNum() {
             return Num;
         }
 
@@ -23,10 +23,10 @@ import java.util.Scanner;
     public class Main {
         public static void main(String[] args) {
             Scanner sc = new Scanner(System.in);
-            Student students[] = new Student[3];
+            Student[] students = new Student[3];
 
             for (int i = 0; i < 3; i++) {
-                String Num = sc.next();
+                int Num = sc.nextInt();
                 String Name = sc.next();
                 students[i] = new Student(Num, Name);
             }
