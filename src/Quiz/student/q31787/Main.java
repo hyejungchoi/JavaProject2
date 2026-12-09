@@ -1,4 +1,4 @@
-package jungol.java.q31787;
+package Quiz.student.q31787;
 
 import java.util.Scanner;
 
